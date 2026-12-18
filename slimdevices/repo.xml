@@ -6,13 +6,13 @@
 
   <plugins>
 
-	<plugin name="PowerSave" version="7.4.1" minTarget="7.4" maxTarget="*">
+	<plugin name="PowerSave" version="7.5.0" minTarget="7.4" maxTarget="*">
 	  <title lang="EN">PowerSave</title>
 	  <desc lang="EN">Power off your squeezebox after a certain amount of time (idle or otherwise)</desc>
-	  <url>https://jasonholtzapple.github.io/slimdevices/plugins/powersave/7.4.1/PowerSave-7.4.1.zip</url>
+	  <url>https://jasonholtzapple.github.io/slimdevices/plugins/powersave/7.5.0/PowerSave-7.5.0.zip</url>
           <creator>Jason Holtzapple</creator>
           <email>jasonholtzapple@gmail.com</email>
-	  <sha>4cf01f941dea1f79914ae1251ae0f9df6230a43c</sha>
+	  <sha>368ffbfed880940b363cec09b16fa1b8998d03ea</sha>
 	</plugin>
 
 	<plugin name="DirectPlay" version="7.0a2" minTarget="7.0" maxTarget="*">
